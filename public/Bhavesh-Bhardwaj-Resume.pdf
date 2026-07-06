@@ -1,0 +1,56 @@
+
+
+Languages: English, Hindi, Punjabi.
+Certifications: 
+Machine Learning Specialization – DeepLearning.AI
+Deep Learning Specialization – DeepLearning.AI
+Generative Adversarial Networks (GANs) Specialization - DeepLearning.AI
+ July 2024 - July 2028
+DELHI TECHNOLOGICAL UNIVERSITY
+Bachelor of Technology, Computer science & engineering
+CGPA - 8.91
+ADDITIONAL INFORMATION
+Computer  Science  undergraduate  focused  on  machine  learning  and  scalable  software  systems.  Experienced  in
+building deep learning models and end-to-end ML pipelines using PyTorch and modern transformer architectures
+across vision and speech tasks. Strong foundation in data structures, algorithms, and backend development, with
+350+  DSA  problems  solved  on  LeetCode.  Interested  in  developing  intelligent  systems  and  reliable  large-scale
+technology solutions.
+BHAVESH  BHARDWAJ
+DELHI,INDIA | bhardwajbhavesh7@gmail.com | LinkedIn  | GitHub  | +918851387078
+ML & Software Developer
+Jan 2026
+SAR → EO Satellite Image Translation — CycleGAN
+PyTorch, Generative Models, Remote Sensing
+• Implemented CycleGAN (~54M parameters) for SAR → EO satellite image translation using Sen12MS dataset.
+• Custom geospatial preprocessing pipeline using rasterio + PyTorch Dataset/DataLoader.
+• Training objectives: adversarial, cycle-consistency, identity losses.
+• Evaluation: SSIM 0.5962, PSNR 20.94, preserving structural fidelity in cross-modal reconstruction.
+EDUCATION
+SKILLS
+SUMMARY
+Aug 2025 – May 2026
+AI/ML Programmer Intern — Lumania Pvt. Ltd.
+PyTorch, Vision Transformers, Medical Imaging
+PROJECTS
+XII GRADE - 93.2%
+X GRADE - 92.6%
+NEW ERA PUBLIC SCHOOL,MAYAPURI
+ July 2011 - March 2023
+Programming: C, C++, Python, Rust, Java, JavaScript
+Machine Learning: PyTorch, TensorFlow, Scikit-learn, OpenCV, LangChain, LangGraph
+Data Analysis: NumPy, Pandas, Matplotlib, Seaborn
+Backend / Tools: FastAPI, Docker, Git, Jupyter, AWS
+Concepts: Data Structures & Algorithms, OS, DBMS(SQL), Computer Networks
+• Fine-tuned Swin Transformer V2-Tiny (~28M parameters) on 35.5k dermoscopic images across 71 skin disease
+classes.
+• Augmentation pipeline: normalization, random cropping, color jitter for lesion texture invariance.
+• Training: AdamW, cosine LR scheduler, label smoothing.
+• Achieved ~91% top-1 validation accuracy across high-cardinality dermatological taxonomy.
+Hindi Medical Speech Recognition — Whisper Fine-Tuning
+Transformers, Speech Processing
+• Fine-tuned Whisper-Tiny (~39M parameters) on domain-specific Hindi medical speech corpus.
+• Audio preprocessing: log-mel spectrogram extraction, token alignment, sequence-to-sequence training.
+• Transfer learning with LR warmup and parameter-efficient fine-tuning.
+• Achieved ~16% Word Error Rate reduction versus base Whisper-Tiny.
+Dec 2025
+EXPERIENCE
