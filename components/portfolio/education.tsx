@@ -24,7 +24,7 @@ export function Education() {
             <p className="mt-1 text-base font-bold">B.Tech, Computer Science &amp; Engineering</p>
             <p className="mt-1 text-sm font-semibold">July 2024 – July 2028</p>
             <div className="mt-4 inline-flex items-center gap-2 rounded-lg border-comic bg-card px-3 py-1.5 text-sm font-extrabold shadow-comic-sm">
-              CGPA: 8.91
+              CGPA: 9.14
             </div>
           </div>
 

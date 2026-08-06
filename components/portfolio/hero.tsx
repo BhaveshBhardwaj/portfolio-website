@@ -13,7 +13,7 @@ const stats: Stat[] = [
   { value: "4000+", label: "NPM Downloads", color: "bg-comic-pink", textWhite: true },
   { value: "800+", label: "LeetCode Solved", color: "bg-comic-blue" },
   { value: "1700+", label: "LeetCode Rating", color: "bg-comic-yellow" },
-  { value: "8.91", label: "CGPA / DTU", color: "bg-comic-green" },
+  { value: "9.14", label: "CGPA / DTU", color: "bg-comic-green" },
 ]
 
 const RESUME_URL =

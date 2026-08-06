@@ -4,7 +4,7 @@ const achievements = [
   {
     icon: Cpu,
     title: "TECHNICAL EXCELLENCE",
-    desc: "8.91 CGPA at DTU with strong CS fundamentals.",
+    desc: "9.14 CGPA at DTU with strong CS fundamentals.",
     color: "bg-comic-blue",
     rotate: "-rotate-2",
   },
@@ -92,7 +92,7 @@ export function About() {
 
             <div className="grid grid-cols-2 gap-4">
               <div className="-rotate-2 rounded-2xl border-comic-thick bg-card p-4 text-center shadow-comic-sm">
-                <div className="text-3xl font-extrabold">8.91</div>
+                <div className="text-3xl font-extrabold">9.14</div>
                 <div className="text-xs font-bold uppercase tracking-wider">CGPA</div>
               </div>
               <div className="rotate-2 rounded-2xl border-comic-thick bg-comic-pink p-4 text-center text-white shadow-comic-sm">
