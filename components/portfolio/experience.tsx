@@ -4,7 +4,7 @@ const items = [
   {
     role: "AI/ML Programmer Intern",
     company: "Lumania Pvt. Ltd.",
-    duration: "Aug 2025 – May 2026",
+    duration: "Aug 2025 – Aug 2026",
     color: "bg-comic-pink",
     textWhite: true,
     rotate: "-rotate-1",
