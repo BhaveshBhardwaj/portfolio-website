@@ -1,7 +1,7 @@
 "use client"
 
 import { useEffect, useState } from "react"
-import { Download, Github, Linkedin, Package, Menu, X } from "lucide-react"
+import { Download, Github, Linkedin, Package, Menu, X, Twitter } from "lucide-react"
 
 const navItems = [
   { label: "About", href: "#about" },
@@ -95,6 +95,15 @@ export function Navbar() {
             >
               <Package className="h-4 w-4" />
             </a>
+            <a
+              href="https://x.com/bitterbhavesh"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="X (Twitter)"
+              className="hidden h-9 w-9 items-center justify-center rounded-lg border-comic bg-foreground text-background shadow-comic-sm transition-transform hover:-translate-y-0.5 sm:flex"
+            >
+              <Twitter className="h-4 w-4" />
+            </a>
 
             <a
               href="https://drive.google.com/file/d/1K9tmvig6UGD9b5gSEZq5U24H2Xcy_97S/view?usp=sharing"
@@ -133,12 +142,12 @@ export function Navbar() {
                 </li>
               ))}
             </ul>
-            <div className="mt-3 grid grid-cols-4 gap-2">
+            <div className="mt-3 grid grid-cols-5 gap-2">
               <a
                 href="https://drive.google.com/file/d/1K9tmvig6UGD9b5gSEZq5U24H2Xcy_97S/view?usp=sharing"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="col-span-4 flex items-center justify-center gap-2 rounded-lg border-comic bg-comic-yellow px-3 py-2 text-sm font-extrabold shadow-comic-sm"
+                className="col-span-5 flex items-center justify-center gap-2 rounded-lg border-comic bg-comic-yellow px-3 py-2 text-sm font-extrabold shadow-comic-sm"
               >
                 <Download className="h-4 w-4" /> View Resume
               </a>
@@ -168,6 +177,15 @@ export function Navbar() {
                 aria-label="NPM"
               >
                 <Package className="h-4 w-4" />
+              </a>
+              <a
+                href="https://x.com/bitterbhavesh"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center justify-center rounded-lg border-comic bg-foreground py-2 text-background shadow-comic-sm"
+                aria-label="X (Twitter)"
+              >
+                <Twitter className="h-4 w-4" />
               </a>
               <a
                 href="mailto:bhardwajbhavesh7@gmail.com"

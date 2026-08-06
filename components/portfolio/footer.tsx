@@ -1,4 +1,4 @@
-import { Github, Linkedin, Package, Mail, Heart } from "lucide-react"
+import { Github, Linkedin, Package, Mail, Heart, Twitter } from "lucide-react"
 
 export function Footer() {
   return (
@@ -61,6 +61,15 @@ export function Footer() {
                 className="flex h-10 w-10 items-center justify-center rounded-lg border-comic bg-comic-pink text-white shadow-comic-sm transition-transform hover:-translate-y-0.5"
               >
                 <Package className="h-4 w-4" />
+              </a>
+              <a
+                href="https://x.com/bitterbhavesh"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="X (Twitter)"
+                className="flex h-10 w-10 items-center justify-center rounded-lg border-comic bg-foreground text-background shadow-comic-sm transition-transform hover:-translate-y-0.5"
+              >
+                <Twitter className="h-4 w-4" />
               </a>
               <a
                 href="mailto:bhardwajbhavesh7@gmail.com"

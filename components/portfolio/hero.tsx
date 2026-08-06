@@ -1,6 +1,6 @@
 "use client"
 
-import { Download, ArrowRight, Github, Linkedin, Package, Sparkles } from "lucide-react"
+import { Download, ArrowRight, Github, Linkedin, Package, Sparkles, Twitter } from "lucide-react"
 
 type Stat = {
   value: string
@@ -122,6 +122,15 @@ export function Hero() {
               className="flex h-11 w-11 items-center justify-center rounded-xl border-comic bg-card shadow-comic-sm transition-transform hover:-translate-y-0.5"
             >
               <Github className="h-5 w-5" />
+            </a>
+            <a
+              href="https://x.com/bitterbhavesh"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="X (Twitter)"
+              className="flex h-11 w-11 items-center justify-center rounded-xl border-comic bg-foreground text-background shadow-comic-sm transition-transform hover:-translate-y-0.5"
+            >
+              <Twitter className="h-5 w-5" />
             </a>
             <a
               href="https://www.npmjs.com/~bhaveshbhardwaj7"

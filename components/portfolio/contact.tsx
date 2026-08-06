@@ -1,4 +1,4 @@
-import { Mail, Github, Linkedin, Package, MapPin, Phone } from "lucide-react"
+import { Mail, Github, Linkedin, Package, MapPin, Phone, Twitter } from "lucide-react"
 
 export function Contact() {
   return (
@@ -103,6 +103,15 @@ export function Contact() {
             >
               <Package className="h-6 w-6" />
               <span className="mt-6 text-lg font-extrabold leading-tight">NPM</span>
+            </a>
+            <a
+              href="https://x.com/bitterbhavesh"
+              target="_blank"
+              rel="noreferrer"
+              className="flex flex-col items-start justify-between rounded-2xl border-comic-thick bg-foreground p-5 text-background shadow-comic transition-transform hover:-translate-y-1 hover:rotate-[-1deg]"
+            >
+              <Twitter className="h-6 w-6" />
+              <span className="mt-6 text-lg font-extrabold leading-tight">X / Twitter</span>
             </a>
           </div>
         </div>
