@@ -2,7 +2,14 @@
 
 import { Download, ArrowRight, Github, Linkedin, Package, Sparkles } from "lucide-react"
 
-const stats = [
+type Stat = {
+  value: string
+  label: string
+  color: string
+  textWhite?: boolean
+}
+
+const stats: Stat[] = [
   { value: "4000+", label: "NPM Downloads", color: "bg-comic-pink", textWhite: true },
   { value: "400+", label: "LeetCode Solved", color: "bg-comic-blue" },
   { value: "1700+", label: "LeetCode Rating", color: "bg-comic-yellow" },
@@ -10,7 +17,7 @@ const stats = [
 ]
 
 const RESUME_URL =
-  "https://drive.google.com/file/d/1HFxHPOspaoQOZonQYQldnjh-sE7noMxM/view?usp=sharing"
+  "https://drive.google.com/file/d/1K9tmvig6UGD9b5gSEZq5U24H2Xcy_97S/view?usp=sharing"
 
 export function Hero() {
   return (
@@ -22,6 +29,7 @@ export function Hero() {
           <div className="relative mb-8">
             <div className="absolute -inset-3 -z-10 rotate-6 rounded-full bg-comic-cyan border-comic-thick shadow-comic" />
             <div className="relative h-36 w-36 overflow-hidden rounded-full border-comic-thick bg-card shadow-comic sm:h-44 sm:w-44">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/bhavesh.png"
                 alt="Bhavesh Bhardwaj"
@@ -82,7 +90,7 @@ export function Hero() {
             <a
               href={RESUME_URL}
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-xl border-comic-thick bg-foreground px-5 py-3 text-sm font-extrabold text-background shadow-comic transition-transform hover:-translate-y-0.5 hover:rotate-[-1deg] sm:text-base"
             >
               <Download className="h-4 w-4" /> View Resume
@@ -100,7 +108,7 @@ export function Hero() {
             <a
               href="https://www.linkedin.com/in/bhaveshbhardwaj7/"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               aria-label="LinkedIn"
               className="flex h-11 w-11 items-center justify-center rounded-xl border-comic bg-comic-blue shadow-comic-sm transition-transform hover:-translate-y-0.5"
             >
@@ -109,7 +117,7 @@ export function Hero() {
             <a
               href="https://github.com/BhaveshBhardwaj"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               aria-label="GitHub"
               className="flex h-11 w-11 items-center justify-center rounded-xl border-comic bg-card shadow-comic-sm transition-transform hover:-translate-y-0.5"
             >
@@ -118,7 +126,7 @@ export function Hero() {
             <a
               href="https://www.npmjs.com/~bhaveshbhardwaj7"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               aria-label="NPM"
               className="flex h-11 w-11 items-center justify-center rounded-xl border-comic bg-comic-pink text-white shadow-comic-sm transition-transform hover:-translate-y-0.5"
             >

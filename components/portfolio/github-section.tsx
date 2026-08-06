@@ -11,6 +11,28 @@ type Repo = {
 
 const repos: Repo[] = [
   {
+    name: "Drop-Secure",
+    description: "Peer to Peer (P2P) seamless data/file transfer (NO size limits).",
+    tags: ["P2P", "Networking"],
+    color: "bg-comic-purple",
+    textWhite: true,
+    rotate: "rotate-2",
+  },
+  {
+    name: "Precedent",
+    description: "AIOps with graph memory to instantly root cause and fix outages.",
+    tags: ["AIOps", "Graph Memory"],
+    color: "bg-comic-cyan",
+    rotate: "-rotate-2",
+  },
+  {
+    name: "ats-score",
+    description: "Evaluates and scores resumes against job descriptions for ATS.",
+    tags: ["NLP", "Resume Scoring"],
+    color: "bg-comic-orange",
+    rotate: "rotate-1",
+  },
+  {
     name: "SAR_TO_EO_CYCLEGAN",
     description: "CycleGAN for cross-modal SAR → EO satellite image translation.",
     tags: ["PyTorch", "GANs", "Remote Sensing"],

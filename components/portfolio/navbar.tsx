@@ -71,7 +71,7 @@ export function Navbar() {
             <a
               href="https://github.com/BhaveshBhardwaj"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               aria-label="GitHub"
               className="hidden h-9 w-9 items-center justify-center rounded-lg border-comic bg-card shadow-comic-sm transition-transform hover:-translate-y-0.5 sm:flex"
             >
@@ -80,7 +80,7 @@ export function Navbar() {
             <a
               href="https://www.linkedin.com/in/bhaveshbhardwaj7/"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               aria-label="LinkedIn"
               className="hidden h-9 w-9 items-center justify-center rounded-lg border-comic bg-comic-blue shadow-comic-sm transition-transform hover:-translate-y-0.5 sm:flex"
             >
@@ -89,7 +89,7 @@ export function Navbar() {
             <a
               href="https://www.npmjs.com/~bhaveshbhardwaj7"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               aria-label="NPM"
               className="hidden h-9 w-9 items-center justify-center rounded-lg border-comic bg-comic-pink text-white shadow-comic-sm transition-transform hover:-translate-y-0.5 sm:flex"
             >
@@ -97,9 +97,9 @@ export function Navbar() {
             </a>
 
             <a
-              href="https://drive.google.com/file/d/1HFxHPOspaoQOZonQYQldnjh-sE7noMxM/view?usp=sharing"
+              href="https://drive.google.com/file/d/1K9tmvig6UGD9b5gSEZq5U24H2Xcy_97S/view?usp=sharing"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               className="hidden items-center gap-2 rounded-lg border-comic bg-comic-yellow px-3 py-1.5 text-sm font-extrabold shadow-comic-sm transition-transform hover:-translate-y-0.5 md:inline-flex"
             >
               <Download className="h-4 w-4" />
@@ -135,9 +135,9 @@ export function Navbar() {
             </ul>
             <div className="mt-3 grid grid-cols-4 gap-2">
               <a
-                href="https://drive.google.com/file/d/1HFxHPOspaoQOZonQYQldnjh-sE7noMxM/view?usp=sharing"
+                href="https://drive.google.com/file/d/1K9tmvig6UGD9b5gSEZq5U24H2Xcy_97S/view?usp=sharing"
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 className="col-span-4 flex items-center justify-center gap-2 rounded-lg border-comic bg-comic-yellow px-3 py-2 text-sm font-extrabold shadow-comic-sm"
               >
                 <Download className="h-4 w-4" /> View Resume
@@ -145,7 +145,7 @@ export function Navbar() {
               <a
                 href="https://github.com/BhaveshBhardwaj"
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 className="flex items-center justify-center rounded-lg border-comic bg-card py-2 shadow-comic-sm"
                 aria-label="GitHub"
               >
@@ -154,7 +154,7 @@ export function Navbar() {
               <a
                 href="https://www.linkedin.com/in/bhaveshbhardwaj7/"
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 className="flex items-center justify-center rounded-lg border-comic bg-comic-blue py-2 shadow-comic-sm"
                 aria-label="LinkedIn"
               >
@@ -163,7 +163,7 @@ export function Navbar() {
               <a
                 href="https://www.npmjs.com/~bhaveshbhardwaj7"
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 className="flex items-center justify-center rounded-lg border-comic bg-comic-pink py-2 text-white shadow-comic-sm"
                 aria-label="NPM"
               >
