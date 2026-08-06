@@ -18,7 +18,7 @@ const items = [
   },
   {
     icon: Code,
-    title: "400+ LeetCode Solved",
+    title: "800+ LeetCode Solved",
     desc: "1700+ rated with strong DSA fundamentals across all major topics.",
     color: "bg-comic-blue",
     rotate: "rotate-2",

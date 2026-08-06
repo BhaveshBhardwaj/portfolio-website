@@ -80,7 +80,7 @@ export function About() {
                 Strong foundation in DSA, operating systems, DBMS, networking, and scalable system
                 design — with{" "}
                 <span className="rounded bg-foreground px-2 py-0.5 text-background">
-                  400+ LeetCode problems
+                  800+ LeetCode problems
                 </span>{" "}
                 solved at a{" "}
                 <span className="rounded bg-foreground px-2 py-0.5 text-background">
@@ -96,7 +96,7 @@ export function About() {
                 <div className="text-xs font-bold uppercase tracking-wider">CGPA</div>
               </div>
               <div className="rotate-2 rounded-2xl border-comic-thick bg-comic-pink p-4 text-center text-white shadow-comic-sm">
-                <div className="text-3xl font-extrabold">400+</div>
+                <div className="text-3xl font-extrabold">800+</div>
                 <div className="text-xs font-bold uppercase tracking-wider">DSA Problems</div>
               </div>
             </div>
